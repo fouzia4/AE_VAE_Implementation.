@@ -26,20 +26,6 @@ The experiments explore latent space representations, image reconstruction, nois
 - Torchvision
 - Jupyter Notebook
 
-## Project Structure
-
-```text
-AE_VAE_Implementation/
-│
-├── AE_VAE_Implementation.ipynb
-├── devoir_ae_vae.py
-├── resultats/
-│   ├── figures
-│   └── experimental_results
-│
-└── README.md
-```
-
 ## Dataset
 
 **MNIST** — handwritten digit images.
